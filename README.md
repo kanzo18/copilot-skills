@@ -48,4 +48,4 @@ Microsoft Copilot (Premium) が必要です（[Microsoft の説明](https://supp
 - 監査系は、元は手元の Python スクリプトで判定していた。この版は、出力ファイルを Copilot に添付し、同じ考え方のチェック表で判定する。データが Copilot に渡るため、添付前に社内ルールを確認する
 - 提供終了の Microsoft Graph CLI（`mgc`）を、Microsoft Graph PowerShell に置き換えた
 
-元のライセンスは `_licenses` にあります。Agent-Skills は CC BY 4.0（https://creativecommons.org/licenses/by/4.0/ ）、terraform-skill は Apache-2.0、その他は MIT です。
+元のスキル: [MicrosoftDocs/Agent-Skills](https://github.com/MicrosoftDocs/Agent-Skills)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）、[antonbabenko/terraform-skill](https://github.com/antonbabenko/terraform-skill)（Apache-2.0）、[basitalisandhu/m365-governance-skills](https://github.com/basitalisandhu/m365-governance-skills)、[dfinke/powershell-ai-skills](https://github.com/dfinke/powershell-ai-skills)、[github/awesome-copilot](https://github.com/github/awesome-copilot)、[merill/msgraph](https://github.com/merill/msgraph)、[microsoft/azure-skills](https://github.com/microsoft/azure-skills)（以上 MIT）。
